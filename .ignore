@@ -1,0 +1,36 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore build output
+build/
+dist/
+
+# Ignore environment files
+.env
+.env.local
+
+# Ignore log files
+*.log
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore IDE files
+.vscode/
+.idea/
+
+# Ignore coverage reports
+coverage/
+
+# Ignore git files
+.git/
+.gitignore
+
+# Ignore miscellaneous
+*.swp
+*.swo
+
+# Ignore yarn and npm lock files
+yarn.lock
+package-lock.json
